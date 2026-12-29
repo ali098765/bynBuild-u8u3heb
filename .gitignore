@@ -1,0 +1,24 @@
+# ملفات منصات تُولَّد تلقائيًا أثناء البناء عبر GitHub Actions
+android/
+ios/
+linux/
+macos/
+windows/
+web/
+
+# ملفات بناء وأدوات Flutter/Dart
+build/
+.dart_tool/
+.flutter-plugin-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# ملفات بيئة التطوير
+.idea/
+.vscode/
+*.iml
+
+# ملفات نظام التشغيل
+.DS_Store
+Thumbs.db
